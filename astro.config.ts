@@ -6,7 +6,7 @@ import unocss from 'unocss/astro'
 // https://astro.build/config
 export default defineConfig({
   server: {
-    port: 4331,
+    port: 3608,
   },
 
   integrations: [preact(), astrobook({}), unocss({ injectReset: true })],
