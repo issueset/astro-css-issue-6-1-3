@@ -1,13 +1,11 @@
-import preact from '@astrojs/preact'
 import { defineConfig } from 'astro/config'
-import astrobook from 'astrobook'
 import unocss from 'unocss/astro'
 
 // https://astro.build/config
 export default defineConfig({
   server: {
-    port: 3613,
+    port: 3614,
   },
 
-  integrations: [preact(), astrobook({}), unocss({ injectReset: true })],
+  integrations: [ unocss({ injectReset: true })],
 })

@@ -18,7 +18,6 @@
     "resolveJsonModule": true,
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
-    "jsxImportSource": "preact"
   },
   "include": ["./src", "./*.js", "./*.mjs", "./*.ts"]
 }

@@ -1,0 +1,23 @@
+---
+import { ClientRouter } from "astro:transitions";
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <ClientRouter />
+</head>
+<body>
+    <div>
+        <ul>
+            <li><a href="/a1" style="text-decoration: underline;">Page A1</a></li>
+            <li><a href="/b2" style="text-decoration: underline;">Page B2</a></li>
+        </ul>
+    </div>
+    <slot />
+</body>
+</html>
+
